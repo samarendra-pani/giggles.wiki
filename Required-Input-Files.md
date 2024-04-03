@@ -46,3 +46,4 @@ The use of haplotags can use external sources of information to make the genotyp
 
 # Linear Reference-based
 
+Documentation will be added later
